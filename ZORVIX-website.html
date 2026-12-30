@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZORVIX helps businesses grow through professional websites and practical technology solutions.">
+  <title>ZORVIX | AI & Technology Solutions</title>
+  <style>
+    :root{--bg:#080b12;--panel:#111827;--gold:#d6ad60;--muted:#a7b0c0;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#fff;line-height:1.7}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(90%,1180px);margin:auto}
+    section{padding:82px 0}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,11,18,.96);border-bottom:1px solid var(--line)}
+    .navbar{min-height:72px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-size:27px;font-weight:800;letter-spacing:3px;color:var(--gold)}
+    .logo span{color:#fff}
+    .nav-links{display:flex;gap:20px;list-style:none}
+    .nav-links a{font-size:13px;color:#d1d5db}
+    .nav-links a:hover{color:var(--gold)}
+    .menu-btn{display:none;background:transparent;color:#fff;border:1px solid var(--line);padding:7px 12px;font-size:22px}
+    .hero{min-height:620px;display:flex;align-items:center;background:radial-gradient(circle at 80% 35%,rgba(214,173,96,.14),transparent 32%),linear-gradient(120deg,#080b12,#101827)}
+    .hero-content{max-width:800px}
+    .eyebrow,.label{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:bold;margin-bottom:15px}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.1;margin-bottom:24px}
+    h1 span{color:var(--gold)}
+    .hero p,.muted{color:var(--muted)}
+    .hero p{font-size:17px;max-width:650px;margin-bottom:30px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:12px 22px;border-radius:5px;font-size:14px;font-weight:bold}
+    .primary{background:var(--gold);color:#111}
+    .outline{border:1px solid var(--gold);color:var(--gold)}
+    .hero-bottom{margin-top:55px;color:#8993a3;font-size:12px;letter-spacing:2px}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .panel,.card,.industry,.step,.price{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:27px}
+    .panel h3{color:var(--gold);margin-bottom:10px}
+    .section-title{font-size:clamp(30px,5vw,44px);line-height:1.2;margin-bottom:16px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:35px}
+    .card{transition:transform .2s,border-color .2s}
+    .card:hover{transform:translateY(-5px);border-color:var(--gold)}
+    .card-icon{font-size:28px;margin-bottom:12px}
+    .card h3{margin-bottom:8px}
+    .card p,.price p,.step p{font-size:14px;color:var(--muted);margin-bottom:15px}
+    .card a{color:var(--gold);font-size:13px}
+    .dark-section{background:#0c111c}
+    .industries{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+    .industry{text-align:center;padding:20px 10px}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+    .step{border-top:2px solid var(--gold)}
+    .step strong{font-size:26px;color:var(--gold)}
+    .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+    .price.featured{border-color:var(--gold)}
+    .price ul{list-style:none;color:#d1d5db;font-size:14px;margin:18px 0}
+    .price li{margin:8px 0}
+    .contact{text-align:center;background:radial-gradient(circle at 50% 100%,rgba(214,173,96,.1),transparent 50%),#0c111c}
+    .contact .muted{max-width:650px;margin:0 auto 25px}
+    footer{padding:38px 0 20px;background:#070a10;border-top:1px solid var(--line)}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .footer-links{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+    .copyright{text-align:center;border-top:1px solid var(--line);margin-top:25px;padding-top:18px;color:#8993a3;font-size:12px}
+    @media(max-width:850px){.nav-links{gap:10px}.nav-links a{font-size:12px}.cards,.prices{grid-template-columns:repeat(2,1fr)}.industries,.steps{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){
+      section{padding:62px 0}.navbar{min-height:66px}.menu-btn{display:block}
+      .nav-links{display:none;position:absolute;top:66px;left:0;width:100%;padding:18px 5%;background:#101827;flex-direction:column;border-bottom:1px solid var(--line)}
+      .nav-links.open{display:flex}.nav-links a{font-size:15px}
+      .hero{min-height:570px}.hero h1{font-size:42px}.hero p{font-size:15px}
+      .grid2,.cards,.prices{grid-template-columns:1fr}.industries,.steps{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:380px){.industries,.steps{grid-template-columns:1fr}.hero h1{font-size:36px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a class="logo" href="#home">ZOR<span>VIX</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li>
+      <li><a href="#industries">Industries</a></li><li><a href="#process">Process</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home"><div class="container hero-content">
+    <div class="eyebrow">BUILD • INNOVATE • GROW</div>
+    <h1>Transform Your Business With <span>Technology.</span></h1>
+    <p>We help businesses build a stronger digital presence through professional websites, smart technology and practical AI-powered solutions.</p>
+    <div class="actions"><a class="btn primary" href="#contact">Start Your Project →</a><a class="btn outline" href="#services">Explore Services</a></div>
+    <div class="hero-bottom">WEB DEVELOPMENT &nbsp; / &nbsp; AI SOLUTIONS &nbsp; / &nbsp; DIGITAL GROWTH</div>
+  </div></section>
+  <section id="about"><div class="container grid2">
+    <div><div class="label">Who We Are</div><h2 class="section-title">Technology that works for your business.</h2>
+      <p class="muted">ZORVIX is a technology-focused brand dedicated to helping businesses improve their digital presence with practical and modern solutions. Our focus is on creating useful digital experiences that help businesses connect with customers and grow online.</p></div>
+    <div class="panel"><h3>Our Mission</h3><p class="muted">To make modern technology more useful and accessible for businesses by building professional digital solutions.</p><br><h3>Our Vision</h3><p class="muted">To grow into an innovative technology company creating valuable digital products and services.</p></div>
+  </div></section>
+  <section class="dark-section" id="services"><div class="container">
+    <div class="label">What We Do</div><h2 class="section-title">Our Technology Services</h2><p class="muted">Practical digital solutions designed around your business requirements.</p>
+    <div class="cards">
+      <article class="card"><div class="card-icon">🌐</div><h3>Website Development</h3><p>Modern, responsive websites designed around your business goals.</p><a href="services.html">Explore service →</a></article>
+      <article class="card"><div class="card-icon">🤖</div><h3>AI Solutions</h3><p>Practical AI-powered tools and automation concepts for business.</p><a href="services.html">Explore service →</a></article>
+      <article class="card"><div class="card-icon">📈</div><h3>Digital Growth</h3><p>Improve your online presence and customer discovery through digital solutions.</p><a href="services.html">Explore service →</a></article>
+      <article class="card"><div class="card-icon">⚙️</div><h3>Business Automation</h3><p>Explore ways to simplify repetitive business tasks using technology.</p><a href="services.html">Explore service →</a></article>
+      <article class="card"><div class="card-icon">💡</div><h3>Technology Consulting</h3><p>Identify useful technology solutions based on business needs.</p><a href="services.html">Explore service →</a></article>
+      <article class="card"><div class="card-icon">📱</div><h3>Digital Experience</h3><p>Create clear and user-friendly digital experiences for customers.</p><a href="services.html">Explore service →</a></article>
+    </div>
+  </div></section>
+  <section id="industries"><div class="container"><div class="label">Our Focus</div><h2 class="section-title">Industries We Focus On</h2><p class="muted">We aim to support businesses across different industries.</p>
+    <div class="industries"><div class="industry">🏠<br>Real Estate</div><div class="industry">🛍️<br>Retail</div><div class="industry">🎓<br>Education</div><div class="industry">🍽️<br>Restaurants</div><div class="industry">🏢<br>Small Business</div><div class="industry">💻<br>Startups</div><div class="industry">🏥<br>Healthcare</div><div class="industry">🧑‍💼<br>Professional Services</div></div>
+  </div></section>
+  <section class="dark-section" id="process"><div class="container"><div class="label">How We Work</div><h2 class="section-title">Our Working Process</h2><p class="muted">Every project follows a clear process to understand the problem and build the right solution.</p>
+    <div class="steps"><article class="step"><strong>01</strong><h3>Research</h3><p>Understand the business and its requirements.</p></article><article class="step"><strong>02</strong><h3>Planning</h3><p>Plan the website, features and project structure.</p></article><article class="step"><strong>03</strong><h3>Development</h3><p>Build and test the digital solution.</p></article><article class="step"><strong>04</strong><h3>Delivery</h3><p>Review the project and deliver the completed work.</p></article></div>
+  </div></section>
+  <section id="pricing"><div class="container"><div class="label">Project Plans</div><h2 class="section-title">Choose Your Project Type</h2><p class="muted">Final project pricing depends on requirements, features and complexity.</p>
+    <div class="prices">
+      <article class="price panel"><h3>Basic Website</h3><p>For businesses starting their online journey.</p><ul><li>✓ Business homepage</li><li>✓ Basic information pages</li><li>✓ Mobile responsive layout</li><li>✓ Contact section</li></ul><a class="btn outline" href="#contact">Get a Quote</a></article>
+      <article class="price panel featured"><h3>Business Website</h3><p>For businesses that need a complete online presence.</p><ul><li>✓ Multiple website pages</li><li>✓ Custom design</li><li>✓ Enquiry features</li><li>✓ Mobile responsive layout</li></ul><a class="btn primary" href="#contact">Get a Quote</a></article>
+      <article class="price panel"><h3>Custom Solutions</h3><p>For businesses with specific technology requirements.</p><ul><li>✓ Custom project planning</li><li>✓ Advanced features</li><li>✓ AI solution exploration</li><li>✓ Project-based development</li></ul><a class="btn outline" href="#contact">Discuss Project</a></article>
+    </div>
+  </div></section>
+  <section class="contact" id="contact"><div class="container"><div class="label">Let's Work Together</div><h2 class="section-title">Have a Project in Mind?</h2><p class="muted">Tell us about your business and the problem you want to solve. Let's explore the right digital solution.</p><a class="btn primary" href="contact.html">Contact ZORVIX →</a></div></section>
+</main>
+<footer><div class="container"><div class="footer-row"><div><a class="logo" href="#home">ZOR<span>VIX</span></a><p class="muted">BUILD • INNOVATE • GROW</p></div><nav class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Contact</a></nav></div><div class="copyright">© <span id="year"></span> ZORVIX. All Rights Reserved.</div></div></footer>
+<script>
+  // Mobile navigation toggle
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  menuBtn.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+    menuBtn.textContent = isOpen ? "✕" : "☰";
+  });
+
+  // Close mobile navigation after selecting a link
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    });
+  });
+
+  // Automatically show the current year in the footer
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
